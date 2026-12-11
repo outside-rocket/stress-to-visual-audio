@@ -1,0 +1,41 @@
+name: mestra
+description: >-
+  Topic 27: Bio-Adaptive Stress Interface & Auditory Regulation System.
+  Connects via BLE to a Fastrack smartwatch (FT_38091) and adapts UI colors
+  and dual-deck audio in real time using Heart Rate, Stress, and SpO2.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.7.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_blue_plus: ^1.35.3
+  audioplayers: ^6.4.0
+  permission_handler: ^11.4.0
+  material_ui: ^1.13.0
+  shared_preferences: ^2.3.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/audio/calm.mp3
+    - assets/audio/moderate_blue.mp3
+    - assets/audio/stressed_abs.mp3
+  fonts:
+    - family: Lexend
+      fonts:
+        - asset: assets/fonts/Lexend[wght].ttf
+    - family: PlusJakartaSans
+      fonts:
+        - asset: assets/fonts/PlusJakartaSans[wght].ttf
+    - family: AtkinsonHyperlegibleNext
+      fonts:
+        - asset: assets/fonts/AtkinsonHyperlegibleNext[wght].ttf
